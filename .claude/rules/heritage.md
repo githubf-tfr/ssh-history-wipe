@@ -1,5 +1,5 @@
 <!-- Généré par githubf-tfr/claude (propagation). Ne pas éditer : écrasé au prochain passage. -->
-> Règles héritées des chapeaux, dans l'ordre. Sources : githubf-tfr/claude@897118b. En cas de contradiction, l'`AGENTS.md` de ce repo gagne.
+> Règles héritées des chapeaux, dans l'ordre. Sources : githubf-tfr/claude@8fe615c. En cas de contradiction, l'`AGENTS.md` de ce repo gagne.
 
 # AGENTS.md — claude (chapeau des projets `~/Git`)
 
@@ -37,8 +37,9 @@ aucune consigne utilisateur requise. Autres tâches complexes : à proposer. Tou
 - Un dispatch = un rôle = un greffon. `<SUBAGENT-STOP>` : le prompt de dispatch nomme le
   greffon, le sous-agent n'invoque rien seul.
 
-**Contexte.** Après chaque livrable écrit sur disque (spec, plan, commit), demande
-`/compact` à l'utilisateur ; `/clear` si la tâche suivante est sans lien.
+**Contexte.** Jamais d'arrêt pour proposer `/compact`. Après un livrable écrit sur disque
+(spec, plan, commit), une ligne `/compact possible` dans la sortie, et on continue. À un arrêt
+normal : `/compact` si le contexte est chargé, `/clear` si la tâche suivante est sans lien.
 
 | Artefact | Emplacement | Versionné |
 |---|---|---|
