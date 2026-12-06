@@ -1,5 +1,5 @@
 <!-- Généré par githubf-tfr/claude (propagation). Ne pas éditer : écrasé au prochain passage. -->
-> Règles héritées des chapeaux, dans l'ordre. Sources : githubf-tfr/claude@8fe615c. En cas de contradiction, l'`AGENTS.md` de ce repo gagne.
+> Règles héritées des chapeaux, dans l'ordre. Sources : githubf-tfr/claude@489fdce. En cas de contradiction, l'`AGENTS.md` de ce repo gagne.
 
 # AGENTS.md — claude (chapeau des projets `~/Git`)
 
@@ -62,9 +62,19 @@ le délai ne compte pas, le parallélisme ne fait que dupliquer l'exploration.
 | `README.md` | Le *comment*, générique et intemporel. Aucune date, aucun avancement. |
 | `KANBAN.md` | Le journal daté. Seule source pour « où on en est ». |
 | `AGENTS.md` | Conventions et invariants pour qui *modifie*. Ni catalogue, ni journal. |
+| Fiche du coffre | Ce que les **autres** doivent savoir du projet. Ni suivi, ni procédure. |
 
 Un seul fichier générique par projet, pas de `README` par sous-dossier. Le **pourquoi** est
 co-localisé : commentaire à côté de la valeur, section « Écartés » pour les refus de fond.
+
+**Fiche du coffre.** Une note par projet dans le coffre Obsidian (MCP `Famille-tra`,
+`/vault/Claude/`), recensée dans `Projets Git.md`, au format de `/vault/AGENTS.md`, avec
+`repo: githubf-tfr/<nom>` en frontmatter. Elle renvoie au repo et n'en recopie rien.
+- *Contenu* : rôle ; ce que le projet offre ou attend des autres (interfaces, données, hôtes) ;
+  décisions qui débordent du repo ; état en une ligne datée. Aucun secret.
+- *Écriture* : à la création du repo, puis dans la tâche qui change un de ces points.
+- *Lecture* : avant de toucher à ce qui concerne un autre projet, lire sa fiche.
+- MCP absent de la session : le signaler une fois, ne rien bloquer.
 
 Créer ou refondre un `KANBAN.md` : partir du gabarit, qui porte ses consignes :
 `claude:gabarits/KANBAN.md` ; sinon `raw.githubusercontent.com/githubf-tfr/claude/main/gabarits/KANBAN.md`.
