@@ -1,5 +1,5 @@
 <!-- Généré par githubf-tfr/claude (propagation). Ne pas éditer : écrasé au prochain passage. -->
-> Règles héritées des chapeaux, dans l'ordre. Sources : githubf-tfr/claude@489fdce. En cas de contradiction, l'`AGENTS.md` de ce repo gagne.
+> Règles héritées des chapeaux, dans l'ordre. Sources : githubf-tfr/claude@fc8a45b. En cas de contradiction, l'`AGENTS.md` de ce repo gagne.
 
 # AGENTS.md — claude (chapeau des projets `~/Git`)
 
@@ -121,8 +121,11 @@ Quand un mot désigne deux choses, le repo tient une section « Vocabulaire » e
    passe fort » proposé de bonne foi. Attends sa valeur exacte.
 2. **Aucun secret en clair, aucun `.env` commité** : que des `*.example`. Les secrets suivis
    sont chiffrés (`git-crypt` sous `rpi/deploiement/`), clé jamais demandée ni acceptée.
-3. ⚠️ `.claude/settings.local.json` contient un mot de passe en clair. Gitignoré, à garder
-   ainsi : ne le recopie pas, ne le colle pas dans un rapport.
+3. ⚠️ `.claude/settings.local.json` (gitignoré) contient un mot de passe en clair : ne le
+   recopie ni ne le cite.
+4. **Jeton Docker Hub** — nouveau jeton, nouveau consommateur, rotation ou retrait : ticket
+   `[jeton]` sur `githubf-tfr/claude` (nom, portée, emplacement de stockage, expiration ;
+   jamais la valeur). Registre : `claude:jetons.md`.
 
 ## Git
 
